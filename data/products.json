@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "prod-1001",
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "stock": 18,
+    "description": "Comfortable wireless headphones with clear sound."
+  },
+  {
+    "id": "prod-1002",
+    "name": "Desk Lamp",
+    "category": "Home",
+    "price": 899,
+    "stock": 32,
+    "description": "Minimal LED desk lamp for study and work."
+  },
+  {
+    "id": "prod-1003",
+    "name": "Everyday Backpack",
+    "category": "Accessories",
+    "price": 1599,
+    "stock": 12,
+    "description": "Lightweight backpack with a laptop compartment."
+  }
+]
